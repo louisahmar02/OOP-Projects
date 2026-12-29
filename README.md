@@ -16,3 +16,4 @@ classes, objects, encapsulation, constructors and member functions.
 g++ student-record/main.cpp -o student-record
 ./student-record
 ```
+- [Lab 11 Employee Payroll](lab-11-employee-payroll/main.cpp) — polymorphism: full-time, part-time and commission-based employees, one common `display()`, total payroll. Uses the custom [String](String/String.h) class.
